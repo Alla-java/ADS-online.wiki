@@ -17,5 +17,6 @@ ADS-online -cерверная часть приложения ADS-online - пл�
 Архитектура сервиса:
 - [Диаграмма классов. Итерация 1](https://disk.yandex.ru/d/ykwRiumQh3iL_g)
 - [Диаграмма классов. Итерация 2](https://drive.google.com/drive/folders/1YfKynud86RIWzCmA1c9uwHZVCs7h5nun?usp=sharing)
+- [Диаграмма классов. Итерация 3](https://drive.google.com/drive/folders/1oqY5r7X9J8k-9qvGDwr4-CLrN27CjAOX?usp=sharing)
 - [Диаграмма компонентов]()
 - [Ссылка на Swagger]()
